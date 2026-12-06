@@ -1,0 +1,29 @@
+{"id": "deploy_days", "question": "What days are production deployments allowed?", "answerable": true, "source": "deployment.md", "section": "Release schedule", "answer_any": ["tuesday"]}
+{"id": "friday", "question": "Can I deploy on a Friday afternoon?", "answerable": true, "source": "deployment.md", "section": "Release schedule", "answer_any": ["not allowed", "no,", "no.", "cannot", "can't", "aren't", "are not"]}
+{"id": "freeze", "question": "When does the end-of-year code freeze start?", "answerable": true, "source": "deployment.md", "section": "Release schedule", "answer_any": ["december 18"]}
+{"id": "canary", "question": "What share of traffic does a canary release get, and for how long?", "answerable": true, "source": "deployment.md", "section": "Pipeline stages", "answer_any": ["5%"]}
+{"id": "undo", "question": "How do I undo a bad release?", "answerable": true, "source": "deployment.md", "section": "Rollback", "answer_any": ["rollback"]}
+{"id": "login_approval", "question": "Who must approve a change to the login system?", "answerable": true, "source": "deployment.md", "section": "Approvals", "answer_any": ["security team"]}
+{"id": "night_page", "question": "How much extra do I get paid when I'm paged in the middle of the night?", "answerable": true, "source": "oncall.md", "section": "Rotation", "answer_any": ["150"]}
+{"id": "sev1_ack", "question": "How quickly must a SEV-1 be acknowledged?", "answerable": true, "source": "oncall.md", "section": "Severity levels", "answer_any": ["5 minutes"]}
+{"id": "postmortem", "question": "What is the deadline for publishing a postmortem?", "answerable": true, "source": "oncall.md", "section": "Postmortems", "answer_any": ["5 working days"]}
+{"id": "incident_lead", "question": "Who leads the response when something breaks in production?", "answerable": true, "source": "oncall.md", "section": "During an incident", "answer_any": ["incident commander", "first responder"]}
+{"id": "pr_size", "question": "What's the maximum size of a pull request?", "answerable": true, "source": "code_review.md", "section": "Pull request size", "answer_any": ["400"]}
+{"id": "core_approvals", "question": "How many approvals do changes in the core directory need?", "answerable": true, "source": "code_review.md", "section": "Review expectations", "answer_any": ["two", "2"]}
+{"id": "merge", "question": "What merge strategy do we use?", "answerable": true, "source": "code_review.md", "section": "Merging", "answer_any": ["squash"]}
+{"id": "leaked_key", "question": "I accidentally committed an API key but didn't push it. What should I do?", "answerable": true, "source": "security.md", "section": "Secrets", "answer_any": ["rotate"]}
+{"id": "prod_access", "question": "How long does production access last?", "answerable": true, "source": "security.md", "section": "Access", "answer_any": ["12 hours"]}
+{"id": "stolen_laptop", "question": "My laptop was stolen, what now?", "answerable": true, "source": "security.md", "section": "Laptops", "answer_any": ["24 hours"]}
+{"id": "gpl", "question": "Can I use a GPL-licensed library?", "answerable": true, "source": "security.md", "section": "Dependencies", "answer_any": ["legal"]}
+{"id": "first_week", "question": "What am I expected to ship in my first week?", "answerable": true, "source": "onboarding.md", "section": "First week", "answer_any": ["small change", "documentation", "bug"]}
+{"id": "probation", "question": "How long is the probation period?", "answerable": true, "source": "onboarding.md", "section": "Probation", "answer_any": ["three months", "3 months"]}
+{"id": "budget", "question": "How much can I spend on courses and books each year?", "answerable": true, "source": "benefits.md", "section": "Training budget", "answer_any": ["3,000", "3000", "3 000"]}
+{"id": "spain", "question": "Can I work from Spain for a month?", "answerable": true, "source": "benefits.md", "section": "Remote work", "answer_any": ["90"]}
+{"id": "b2b_leave", "question": "How many days off do contractors get?", "answerable": true, "source": "benefits.md", "section": "Time off", "answer_any": ["24"]}
+{"id": "raw_telemetry", "question": "How long do we keep raw sensor data from the robots?", "answerable": true, "source": "data_retention.md", "section": "Telemetry", "answer_any": ["90 days"]}
+{"id": "audit_logs", "question": "How long are audit logs retained?", "answerable": true, "source": "data_retention.md", "section": "Logs", "answer_any": ["5 years", "five years"]}
+{"id": "telemetry_db", "question": "Which database stores telemetry?", "answerable": true, "source": "architecture.md", "section": "Data stores", "answer_any": ["clickhouse"]}
+{"id": "firmware", "question": "How are firmware updates rolled out to robots?", "answerable": true, "source": "architecture.md", "section": "Firmware updates", "answer_any": ["wave", "10%"]}
+{"id": "parental", "question": "What is the company's parental leave policy?", "answerable": false}
+{"id": "ceo", "question": "Who is the CEO of Kestrel Robotics?", "answerable": false}
+{"id": "salary", "question": "What is the salary range for a junior engineer?", "answerable": false}
