@@ -1,5 +1,7 @@
 # doc-qa-rag
 
+[![tests](https://github.com/byterpp/doc-qa-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/byterpp/doc-qa-rag/actions/workflows/ci.yml)
+
 Ask questions about a folder of documents and get answers **with citations**, running fully locally
 with open models through [Ollama](https://ollama.com). The search is also exposed as an **MCP server**,
 so Claude Desktop, IDE agents or any other MCP client can use it as a tool.
